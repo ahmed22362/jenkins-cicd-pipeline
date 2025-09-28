@@ -7,5 +7,5 @@ RUN npm install --production
 
 COPY node_app/ .
 
-EXPOSE 3000
+EXPOSE 8081
 CMD ["npm", "start"]
